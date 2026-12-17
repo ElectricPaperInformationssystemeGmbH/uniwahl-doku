@@ -32,7 +32,7 @@ Die linke Liste enthält die zur Verfügung stehenden Feldbezeichner.
 
 **Hinweis:** Zulässig sind in den Überschriften Buchstaben (auch Umlaute, „ß“ und die meisten Buchstaben anderer Sprachen), Ziffern, Punkt, Bindestrich und Unterstrich. Am Anfang steht ein Buchstabe oder ein Unterstrich. Leerzeichen und andere Zeichen sind nicht zulässig.
 
-Anders als bei [„Neues Feld“](#neues-feld) formt uniWAHL die Überschriften beim Einlesen **nicht** um, weil der Import des Wahlverzeichnisses die Spalten unter genau diesem Namen sucht. Prüfen und ändern Sie daher bitte die erste Zeile Ihrer Wahlverzeichnis-Datei.<br /><br />![](./img/20260520133838.png)
+Anders als bei [„Neues Feld“](#neues-feld) formt uniWAHL die Überschriften beim Einlesen **nicht** um, weil der Import des Wahlverzeichnisses die Spalten unter genau diesem Namen sucht. Prüfen und ändern Sie daher bitte die erste Zeile Ihrer Wahlverzeichnis-Datei.
 
 Leere Überschriften werden übergangen. Ist eine andere Überschrift nicht zulässig, wird **kein** Feldbezeichner übernommen, und uniWAHL nennt die betroffene Überschrift, zum Beispiel:
 
