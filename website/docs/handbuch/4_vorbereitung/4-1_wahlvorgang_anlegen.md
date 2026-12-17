@@ -84,6 +84,22 @@ Pflichtfelder sind:
 
 *Abb. : Erforderliche Felder für den Wahlimport*
 
+**Zusätzliche Spalten übernehmen**
+
+Die Überschriften der Importdatei dürfen auch Leerzeichen, Schrägstriche, Doppelpunkte oder Pluszeichen enthalten. Für eine zusätzliche Spalte gilt der Name, den Sie in der Zuordnung der Personendaten links eintragen; ohne Eintrag gilt die Überschrift. Daraus bildet uniWAHL den internen Namen wie bei „Neues Feld“ (→ [Personendaten konfigurieren](./4-8_personendaten.md#neues-feld)). Angezeigt wird der ursprüngliche Text.
+
+Vor dem Einlesen nennt ein Hinweis alle umgeformten Namen, zum Beispiel:
+
+> Interne Feldnamen dürfen keine Leerzeichen und Sonderzeichen enthalten. Diese Felder heißen deshalb intern anders: „Rufname (optional)“ → „Rufname_optional“. Angezeigt wird weiterhin der ursprüngliche Text. Gibt es ein Feld in der WHL-Datei schon, bleibt dessen angezeigter Text.
+
+In diesen Fällen bleibt der Assistent auf der Zuordnung stehen. Ändern Sie dann den Namen in der linken Spalte:
+
+| Ursache | Meldung |
+|---|---|
+| Zwei Zeilen ergeben dasselbe Feld. | Zwei Zeilen der Zuordnung ergeben dasselbe Feld „Rufname_optional“: „Rufname (optional)“ und „Rufname/optional“. Bitte tragen Sie in der linken Spalte unterschiedliche Namen ein. |
+| Der Name einer festen Zeile ist schon vergeben. | Der Feldname „Vorname“ ist in der Zuordnung schon vergeben. Bitte tragen Sie in der linken Spalte einen anderen Namen ein. |
+| Es bleibt kein Name übrig. | Aus „???“ lässt sich kein Feldname bilden. Bitte tragen Sie in der linken Spalte einen Namen mit Buchstaben oder Ziffern ein. |
+
 Anschließend werden die in der Datei erkannten Wahlbereiche angezeigt. In der Tabelle lassen sich nun die Sitze eingeben; klicken Sie dann auf `Weiter`. Im vierten Schritt meldet uniWAHL, dass die neue Wahl erzeugt wurde: „Bestätigen Sie 'FERTIG', um die Wahl jetzt zu öffnen.“ Mit `Fertig` wird das neue Wahlprojekt geöffnet.
 
 ![Abb. : Importierte Wahlbereiche / Gruppen inklusive weiterer Daten zur Nachkontrolle](./img/20260304114702.png)
