@@ -87,6 +87,8 @@ Einige Felder erscheinen nur, wenn die Wahlordnung sie vorsieht (→ [Wahlordnun
 | „... Frauen“ / „... Männer“ | „Betriebsratswahl“ (Registerkarte „Allgemein“) aktiv |
 | „Mindestzahl Sitze für Minderheit“ | „Betriebsratswahl“ (Registerkarte „Allgemein“) aktiv |
 
+Ist „Mehrheitswahl trotz mehrerer Listen“ eingestellt, kann die Wahlordnung festlegen, dass je Liste höchstens eine Person angekreuzt werden darf (→ [Höchstens eine Stimme je Liste](./4-2_wahlordnung.md#hoechstens-eine-stimme-je-liste)). Ist diese Option angekreuzt und hat jede wählende Person mehr Stimmen, als es Listen gibt, erscheint beim Speichern des Wahlbereichs ein Hinweis. Die Stimmenzahl wird nicht geändert.
+
 ## Unteres Feld {#unteres-feld}
 
 Das untere Feld enthält einige Zahlenangaben über Wähler:innen, Stimmen und Stimmzettel, die sich aus der Kandidat:inneneingabe sowie der Auszählung ergeben.

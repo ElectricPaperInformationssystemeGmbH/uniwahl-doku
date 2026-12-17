@@ -2,6 +2,8 @@
 title: "Wahlordnung"
 ---
 
+import Link from '@docusaurus/Link';
+
 Mit dieser Schaltfläche ![](./img/20260304105045.png) oder durch den Menübefehl: `Konfiguration / Wahlordnung` wird ein Register geöffnet, in dem die Einzelheiten der gültigen Wahlordnung eingegeben werden können. Es enthält vier Registerkarten:
 
 - Allgemein
@@ -234,6 +236,20 @@ Die Zuordnung der erworbenen Sitze nach der Stimmenzahl der Liste kann nach dem 
 **...trotzdem Listenname:** Obwohl die Liste aufgelöst wurde, da nur ein Listenwahlvorschlag eingereicht wurde und deshalb Mehrheitswahl stattfindet, soll der Name der Liste weitergeführt werden. Sie heißt jetzt „Kennwort".
 
 **Mehrheitswahl auch bei mehreren Listen möglich:** Einige Wahlordnungen schreiben vor, dass unter bestimmten Bedingungen (z.B. wenige Kandidat:innen) trotz mehrerer eingereichter Listen Mehrheitswahl stattfindet. Wenn der Fall gegeben ist, muss bei dem Wahlbereich diese Option gewählt werden.
+
+<Link id="hoechstens-eine-stimme-je-liste" style={{scrollMarginTop: 'calc(var(--ifm-navbar-height) + 0.5rem)'}} />**Höchstens eine Stimme je Liste:** In Wahlbereichen, für die „Mehrheitswahl trotz mehrerer Listen“ eingestellt ist, darf je Liste höchstens eine Person angekreuzt werden. In allen anderen Wahlbereichen hat die Option keine Wirkung. Sie ist nur wählbar, wenn „Mehrheitswahl auch bei mehreren Listen möglich“ angekreuzt ist. Wird „Mehrheitswahl auch bei mehreren Listen möglich“ abgewählt, wird auch „Höchstens eine Stimme je Liste“ abgewählt und gesperrt. Nach erneutem Ankreuzen ist „Höchstens eine Stimme je Liste“ wieder wählbar, aber leer.
+
+Die Option regelt nur, ob ein Stimmzettel gültig ist. Die Sitzverteilung ändert sie nicht, auch nicht in Verbindung mit „Sitze pro Liste“.
+
+Hat in einem solchen Wahlbereich jede wählende Person mehr Stimmen, als es Listen gibt, erscheint beim Speichern des Wahlbereichs ein Hinweis, etwa: „Im Wahlbereich „…“ hat jede wählende Person 5 Stimmen, es gibt aber nur 3 Listen. Die Wahlordnung lässt höchstens eine Stimme je Liste zu. Deshalb können höchstens 3 Stimmen ausgeschöpft werden. Die Stimmenzahl wird nicht geändert.“ Der Hinweis ändert nichts an den Eingaben.
+
+:::note Online-Wahl und „Höchstens eine Stimme je Liste“
+
+- **Online-Wahlsystem der zweiten Generation:** Die Regel wird an die Wahlkabine übergeben. Die Wahlkabine warnt beim Ankreuzen; ein Stimmzettel mit mehr als einer Person in einer Liste ist ungültig.
+- **Ausnahme Listenkreuz:** Hat eine Liste in einem solchen Wahlbereich ein eigenes Ankreuzfeld für die ganze Liste (Listenkreuz), wird die Regel für diesen Wahlbereich **nicht** an die Wahlkabine übergeben. Die Wahlkabine würde das Listenkreuz sonst als Stimme der Liste zählen.
+- **Online-Wahlsystem der ersten Generation:** Es kennt die Option nicht.
+
+:::
 
 ### Wenn Liste erschöpft {#wenn-liste-erschoepft}
 
