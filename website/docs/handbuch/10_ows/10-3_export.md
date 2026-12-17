@@ -83,6 +83,8 @@ Die Konfigurationsdatei wird anschließend ausgegeben und im Arbeitsverzeichnis 
 
 Zusätzlich zur JSON-Datei wird die Datei `<whl>_sg_out.zip` geschrieben. Sie enthält die Wahl als JSON-Datei, die Wählerdatei (Spalten `username`, `authorized-election-ids` und `area_name`) sowie eine Berichtsdatei. Die zweite Generation wird unter `OWS / Einstellungen` mit „Nächste OWS-Generation verwenden“ eingeschaltet; SmartLinks lassen sich mit `OWS / SmartLink testen` ausprobieren.
 
+Ist in der Wahlordnung [„Höchstens eine Stimme je Liste“](../4_vorbereitung/4-2_wahlordnung.md#hoechstens-eine-stimme-je-liste) angekreuzt, wird diese Regel für Wahlbereiche mit „Mehrheitswahl trotz mehrerer Listen“ an die Wahlkabine übergeben, und die Wahlkabine warnt beim Ankreuzen. Ausgenommen sind Wahlbereiche, in denen eine Liste ein eigenes Ankreuzfeld für die ganze Liste (Listenkreuz) hat.
+
 :::
 
 ## Ausgabe als Excel-Tabelle (End of life) {#ausgabe-als-excel-tabelle-end-of-life}

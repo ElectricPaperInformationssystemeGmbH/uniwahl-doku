@@ -65,6 +65,16 @@ Die Ansicht „Ungültige Stimmzettel“ listet alle Stimmzettel auf, die nicht 
 
 In der Spalte Ursache steht der Grund für die Ungültigkeit. Im gezeigten Beispiel wurde der Stimmzettel als ungültig gewertet, weil die Option „Ungültig“ ausgewählt wurde. Dadurch kann im Prüf- oder Nachzählfall nachvollzogen werden, weshalb ein Stimmzettel nicht als gültig gezählt wurde.
 
+:::note Online-Wahlsystem der zweiten Generation: zu viele Stimmen je Liste
+
+Sind in einer Liste mehr Personen angekreuzt als erlaubt, wertet die Online-Wahl den Stimmzettel selbst als ungültig. Beim Import zählt er deshalb auch in uniWAHL als ungültig. In der Spalte Ursache steht dann zum Beispiel `Ungültig: mehr als eine Stimme je Liste (Liste 1)`; in Klammern steht die Liste.
+
+Ist mehr als eine Stimme je Liste erlaubt, lautet der Text „mehr als N Stimmen je Liste“ (N = erlaubte Zahl). Liefert die Online-Wahl keine lesbare Zahl, lautet er „zu viele Stimmen je Liste“.
+
+Siehe auch [Höchstens eine Stimme je Liste](../4_vorbereitung/4-2_wahlordnung.md#hoechstens-eine-stimme-je-liste) in der Wahlordnung.
+
+:::
+
 ### Personen und Stimmen {#personen-und-stimmen}
 
 Die Tabelle „Personen und Stimmen“ zeigt das Ergebnis auf Kandidat*innenebene. Jede Zeile enthält den Namen einer Person, eine interne ID und die erreichte Stimmenzahl.
