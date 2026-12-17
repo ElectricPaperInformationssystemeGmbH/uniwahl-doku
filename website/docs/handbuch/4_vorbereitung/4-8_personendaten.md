@@ -30,7 +30,15 @@ Die linke Liste enthält die zur Verfügung stehenden Feldbezeichner.
 
 :::warning
 
-**Hinweis:** Feldbezeichner dürfen weder Leer- noch spezielle Sonderzeichen enthalten, prüfen und ändern Sie daher bitte die Kopfzeile Ihrer Wahlverzeichnis-Datei.<br /><br />![](./img/20260520133838.png)
+**Hinweis:** Zulässig sind in den Überschriften Buchstaben (auch Umlaute, „ß“ und die meisten Buchstaben anderer Sprachen), Ziffern, Punkt, Bindestrich und Unterstrich. Am Anfang steht ein Buchstabe oder ein Unterstrich. Leerzeichen und andere Zeichen sind nicht zulässig.
+
+Anders als bei [„Neues Feld“](#neues-feld) formt uniWAHL die Überschriften beim Einlesen **nicht** um, weil der Import des Wahlverzeichnisses die Spalten unter genau diesem Namen sucht. Prüfen und ändern Sie daher bitte die erste Zeile Ihrer Wahlverzeichnis-Datei.<br /><br />![](./img/20260520133838.png)
+
+Leere Überschriften werden übergangen. Ist eine andere Überschrift nicht zulässig, wird **kein** Feldbezeichner übernommen, und uniWAHL nennt die betroffene Überschrift, zum Beispiel:
+
+> Es wurden keine Feldbezeichner übernommen. Diese Überschrift ist als Feldbezeichner nicht zulässig: „Rufname(optional)“.
+
+Ändern Sie dann die erste Zeile der Datei und lesen Sie die Datei erneut ein.
 
 :::
 
@@ -48,14 +56,53 @@ In der Mitte stehen nur die beiden Tasten zum Übernehmen und Entfernen:
 
 Die ausgewählten Felder stehen rechts in der Liste „Ausgewählte Felder:“.
 
-&gt; **Feldbezeichner bearbeiten**: Öffnet einen Dialog zum Bearbeiten der Feldbezeichner. Ändern Sie in der rechten Spalte „Texte im Tabellenkopf“ den Begriff und beenden mit „OK“. Es werden dabei die **internen** Bezeichner **nicht** geändert, sondern nur die „Ausgabetexte”, die in den Tabellenköpfen der Ausgabedokumente (Bekanntmachungen, Stimmzettel) erscheinen.
+&gt; **Feldbezeichner bearbeiten**: Öffnet einen Dialog zum Bearbeiten der Feldbezeichner. Links steht unter „Felder (intern)“ der interne Name, rechts unter „Texte im Tabellenkopf“ der angezeigte Text. Nur der rechte Text lässt sich ändern. Ändern Sie in der rechten Spalte „Texte im Tabellenkopf“ den Begriff und beenden mit „OK“. Es werden dabei die **internen** Bezeichner **nicht** geändert, sondern nur die „Ausgabetexte”, die in den Tabellenköpfen der Ausgabedokumente (Bekanntmachungen, Stimmzettel) erscheinen.
 
 ![](./img/20260309122418.png)
 Abb.: Feldbezeichner bearbeiten – Spalten „Felder (intern)“ und „Texte im Tabellenkopf“
 
 &gt; **E-Mail hinzufügen / bearbeiten:** Die E-Mail-Adresse wird als Attribut hinzugefügt und später in Standardform vorgeschlagen.
 
-&gt; **Neues Feld**: Öffnet einen Dialog für die Definition eines neuen Feldbezeichners. Die Vorgabe „Zusatz“ kann beliebig geändert werden.
+&gt; **Neues Feld**: Öffnet einen Dialog für die Definition eines neuen Feldbezeichners. Die Vorgabe „Zusatz“ kann beliebig geändert werden. Der Name darf auch Leerzeichen und Sonderzeichen enthalten.
+
+#### Neues Feld: interner Name und angezeigter Text {#neues-feld}
+
+Jedes neue Feld hat einen internen Namen und einen angezeigten Text. Den internen Namen bildet uniWAHL aus Ihrer Eingabe. Er besteht aus Buchstaben (auch Umlaute, „ß“ und die meisten Buchstaben anderer Sprachen), Ziffern, Punkt, Bindestrich und Unterstrich; am Anfang steht ein Buchstabe oder ein Unterstrich. Angezeigt wird der Text, den Sie eingegeben haben, im Formular und in den Dokumenten.
+
+| Ihre Eingabe (angezeigter Text) | Interner Name |
+|---|---|
+| Rufname (optional) | `Rufname_optional` |
+| Titel & Grad | `Titel_Grad` |
+| Straße/Nr. | `Straße_Nr.` |
+| 2.Vorname | `_2.Vorname` |
+| E-Mail | `E-Mail` (unverändert) |
+| Prénom | `Prénom` (unverändert) |
+
+Hat uniWAHL den Namen umgeformt, erscheint ein Hinweis, zum Beispiel:
+
+> Das Feld heißt intern „Rufname_optional“. Angezeigt wird „Rufname (optional)“. Der interne Name darf keine Leerzeichen und Sonderzeichen enthalten. Den angezeigten Text können Sie unter „Feldbezeichner bearbeiten“ ändern.
+
+In diesen Fällen wird die Eingabe abgewiesen:
+
+- **Das Feld ist schon ausgewählt.** Groß- und Kleinschreibung zählt dabei nicht.
+
+  > Die Eingabe „Rufname/optional“ ergibt den internen Namen „Rufname_optional“. Das Feld „Rufname_optional“ befindet sich schon in Ihrer Auswahl. Bitte geben Sie einen anderen Namen ein.
+
+- **Das Feld steht nur in der linken Liste.** Auch hier zählt Groß- und Kleinschreibung nicht.
+
+  > Das Feld „Raum“ steht schon in der Liste der Feldbezeichner. Übernehmen Sie es dort mit „Auswählen“ oder geben Sie einen anderen Namen ein.
+
+- **Es bleibt kein Name übrig.**
+
+  > Aus „???“ lässt sich kein Feldname bilden. Bitte geben Sie einen Namen mit Buchstaben oder Ziffern ein.
+
+### Änderungen mit „OK“ speichern {#aenderungen-mit-ok-speichern}
+
+Enthält eine der beiden Listen einen nicht zulässigen Feldbezeichner, etwa aus einem älteren Layout, bleibt das Fenster nach „OK“ offen. Ihre übrigen Änderungen bleiben erhalten, sind aber noch nicht gespeichert. Die Meldung nennt den betroffenen Feldbezeichner und die zulässigen Zeichen. Sie beginnt so:
+
+> Die Änderungen sind noch nicht gespeichert. Dieser Feldbezeichner ist nicht zulässig: …
+
+Entfernen Sie das Feld aus beiden Listen und legen Sie es mit [„Neues Feld“](#neues-feld) neu an.
 
 ## So werden die speziellen Personendaten in den Ausgabedokumenten mit angezeigt: {#so-werden-die-speziellen-personendaten-in-den-ausgabedokumenten-mit-angezeigt}
 
